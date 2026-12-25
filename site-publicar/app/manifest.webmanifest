@@ -1,0 +1,47 @@
+{
+  "name": "MeuSaldo — Gestão Financeira",
+  "short_name": "MeuSaldo",
+  "description": "Controle de contas a pagar, entradas de salário, créditos e débitos nas suas contas bancárias.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F766E",
+  "theme_color": "#0F766E",
+  "categories": ["finance", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Registrar Débito",
+      "short_name": "Débito",
+      "description": "Lançar um novo gasto ou débito",
+      "url": "./index.html?action=debit"
+    },
+    {
+      "name": "Receber Salário",
+      "short_name": "Salário",
+      "description": "Registrar entrada de salário",
+      "url": "./index.html?action=salary"
+    }
+  ]
+}
